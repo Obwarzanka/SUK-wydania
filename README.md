@@ -2,7 +2,7 @@
 
 Paczki do pobrania programu **SUK**, symulatora urządzeń komputerowych srk (pulpit LCS, edytory zobrazowania, układu torowego i rozkładu jazdy). Kod źródłowy nie jest publiczny.
 
-**[Pobierz SUK 0.1.26](https://github.com/Obwarzanka/SUK-wydania/releases/tag/v0.1.26)**
+**[Pobierz SUK 0.1.27](https://github.com/Obwarzanka/SUK-wydania/releases/tag/v0.1.27)**
 
 ## Uruchomienie
 
