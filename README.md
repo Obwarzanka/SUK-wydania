@@ -10,7 +10,7 @@ Paczki do pobrania programu **SUK**, symulatora urządzeń komputerowych srk (pu
 2. Rozpakuj ZIP.
 3. Uruchom `uruchom_lcs_testowy.cmd` i wybierz scenariusz. Gra SimRail nie jest do tego potrzebna.
 
-Współpraca z grą SimRail: patrz `INSTRUKCJA.md` w paczce. Gotowych stacji z gry w paczce nie ma, buduje się je z własnej kopii gry.
+Współpraca z grą SimRail: patrz `INSTRUKCJA.md` w paczce. Paczka `pelna` ma wszystkie układy torowe, zobrazowania i gotowe stacje. Paczka `publiczna` jest mniejsza, bez stacji z gry.
 
 Wersja rozwojowa, możliwe błędy.
 
@@ -19,5 +19,7 @@ Wersja rozwojowa, możliwe błędy.
 © 2026 Autorzy projektu SUK. Wszelkie prawa zastrzeżone.
 
 Układy torowe Wrocławia zawierają dane © autorzy [OpenStreetMap](https://www.openstreetmap.org/copyright), na licencji ODbL.
+
+Rysunki stacji w paczce `pelna` pochodzą z gry SimRail – tylko do własnego użytku.
 
 Projekt nieoficjalny, niezwiązany z twórcami gry SimRail.
